@@ -1,0 +1,163 @@
+{
+  "demo": true,
+  "title": "Harbor Paper Co.",
+  "rowCount": 9,
+  "included": 8,
+  "held": 1,
+  "referenceOnly": 0,
+  "flaggedRows": 0,
+  "issues": 2,
+  "groups": [
+    {
+      "id": "000481",
+      "entity": "",
+      "currency": "USD",
+      "date": "2026-11-04",
+      "status": "paid",
+      "amount": "183.50",
+      "fee": "6.50",
+      "net": "177.00",
+      "expected": "177.00",
+      "difference": "0.00",
+      "check": "MATCH",
+      "count": 4,
+      "reasons": [],
+      "rows": [
+        {
+          "line": 2,
+          "order": "#00112",
+          "type": "charge",
+          "date": "2026-11-01 08:00:00 -0400",
+          "payoutDate": "2026-11-04",
+          "amount": "125.00",
+          "fee": "3.95",
+          "net": "121.05",
+          "notes": []
+        },
+        {
+          "line": 3,
+          "order": "#00113",
+          "type": "charge",
+          "date": "2026-11-01 11:29:00 -0400",
+          "payoutDate": "2026-11-04",
+          "amount": "80.00",
+          "fee": "2.55",
+          "net": "77.45",
+          "notes": []
+        },
+        {
+          "line": 4,
+          "order": "#00112",
+          "type": "refund",
+          "date": "2026-11-02 15:08:00 -0400",
+          "payoutDate": "2026-11-04",
+          "amount": "-20.00",
+          "fee": "0.00",
+          "net": "-20.00",
+          "notes": []
+        },
+        {
+          "line": 5,
+          "order": "",
+          "type": "adjustment",
+          "date": "2026-11-02 17:45:00 -0400",
+          "payoutDate": "2026-11-04",
+          "amount": "-1.50",
+          "fee": "0.00",
+          "net": "-1.50",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "id": "000482",
+      "entity": "",
+      "currency": "USD",
+      "date": "2026-11-04",
+      "status": "paid",
+      "amount": "235.00",
+      "fee": "7.50",
+      "net": "227.50",
+      "expected": "242.50",
+      "difference": "-15.00",
+      "check": "DIFFERENCE",
+      "count": 2,
+      "reasons": [],
+      "rows": [
+        {
+          "line": 6,
+          "order": "#00114",
+          "type": "charge",
+          "date": "2026-11-02 10:54:00 -0400",
+          "payoutDate": "2026-11-04",
+          "amount": "250.00",
+          "fee": "7.50",
+          "net": "242.50",
+          "notes": []
+        },
+        {
+          "line": 7,
+          "order": "",
+          "type": "reserved_funds",
+          "date": "2026-11-02 22:10:00 -0400",
+          "payoutDate": "2026-11-04",
+          "amount": "-15.00",
+          "fee": "0.00",
+          "net": "-15.00",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "id": "000483",
+      "entity": "",
+      "currency": "EUR",
+      "date": "2026-11-05",
+      "status": "deposited",
+      "amount": "120.00",
+      "fee": "4.26",
+      "net": "115.74",
+      "expected": "115.74",
+      "difference": "0.00",
+      "check": "MATCH",
+      "count": 2,
+      "reasons": [],
+      "rows": [
+        {
+          "line": 8,
+          "order": "#00115",
+          "type": "charge",
+          "date": "2026-11-03 09:32:00 +0100",
+          "payoutDate": "2026-11-05",
+          "amount": "145.00",
+          "fee": "4.26",
+          "net": "140.74",
+          "notes": []
+        },
+        {
+          "line": 9,
+          "order": "#00110",
+          "type": "chargeback",
+          "date": "2026-11-03 12:11:00 +0100",
+          "payoutDate": "2026-11-05",
+          "amount": "-25.00",
+          "fee": "0.00",
+          "net": "-25.00",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    {
+      "source": "transactions",
+      "line": 10,
+      "id": "",
+      "entity": "",
+      "order": "#00116",
+      "currency": "EUR",
+      "net": "28.80",
+      "reason": "Unsettled or unknown payout status (pending) / Missing or invalid payout ID"
+    }
+  ]
+}
